@@ -1,0 +1,307 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: 'Satoshi', sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.spacing {
+    width: 100%;
+    max-width: 1440px;
+}
+
+
+
+.discount-for-sign {
+    width: 100%;
+    height: 38px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+
+#discount-for-sign-x {
+    display: none;
+}
+
+.discount-for-sign p {
+    color: white;
+    font-size: 14px;
+}
+
+.discount-for-sign p a {
+    color: white;
+    font-size: 14px;
+    text-decoration: underline;
+}
+
+.x-label {
+    display: flex;
+    position: absolute;
+    right: 100px;
+    width: 20px;
+    height: 20px;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.discount-for-sign:has(#discount-for-sign-x:checked) {
+    display: none;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    width: 100%;
+    padding: 24px 100px;
+}
+
+.header-logo {
+    width: 160px;
+    height: 22px;
+}
+
+.header-logo img {
+    width: 100%;
+    height: 100%;
+}
+
+nav {
+    display: flex;
+    flex: 1;
+    max-width: 321px;
+    justify-content: space-between;
+}
+
+nav a {
+    font-size: 16px;
+    color: black;
+}
+
+nav a:first-child {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+nav a:first-child img {
+    width: 16px;
+    height: 16px;
+}
+
+nav a:hover {
+    opacity: 0.5;
+}
+
+.header-costum-input {
+    display: flex;
+    position: relative;
+    max-width: 577px;
+    flex: 1;
+}
+
+.header-costum-input input {
+    width: 100%;
+    height: 48px;
+    padding: 12px 52px;
+    border-radius: 62px;
+    border: none;
+    background-color: #F0F0F0;
+}
+
+.header-costum-input input:placeholder {
+    color: black;
+    opacity: 0.4;
+    font-size: 16px;
+}
+
+.header-costum-input button {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    border: none;
+
+    left: 12px;
+    top: 12px;
+}
+
+.header-costum-input button img {
+    width: 100%;
+    height: 100%;
+}
+
+.header-costum-input button:hover {
+    opacity: 0.5;
+}
+
+.acc-cart {
+    display: flex;
+    gap: 14px;
+}
+
+.acc-cart a {
+    width: 24px;
+    height: 24px;
+}
+
+.acc-cart a img {
+    width: 100%;
+    height: 100%;
+}
+
+.acc-cart a:hover {
+    opacity: 0.5;
+}
+
+.header-search {
+    display: none;
+}
+
+.burger-menu {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    height: 100vh;
+
+    gap: 8px;
+    padding: 0px 20px;
+
+    position: absolute;
+    top: 136px;
+    left: 0px;
+
+    background-color: white;
+
+    display: none;
+}
+
+.burger-menu a {
+    font-size: 16px;
+    color: black;
+}
+
+.burger-menu a:hover {
+    opacity: 0.5;
+}
+
+#burger-menu-chekbox {
+    display: none;
+}
+
+.burger-menu-label {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    width: 24px;
+    height: 24px;
+
+    display: none;
+}
+
+.burger-menu-label p {
+    position: absolute;
+    width: 18.75px;
+    height: 2px;
+    left: 2.6px;
+    border-radius: 15px;
+    background-color: black;
+
+    transition: transform 0.25s ease, opacity 0.2s ease;
+}
+
+.line-one {
+    top: 4.88px;
+}
+
+.line-two {
+    transform: translateY(-50%);
+    top: 50%;
+}
+
+.line-three {
+    bottom: 4.88px;
+}
+
+#burger-menu-chekbox:checked~.burger-menu-label .line-one {
+    transform: translateY(6.12px) rotate(-45deg);
+}
+
+#burger-menu-chekbox:checked~.burger-menu-label .line-two {
+    transform: rotate(45deg);
+    opacity: 0;
+}
+
+#burger-menu-chekbox:checked~.burger-menu-label .line-three {
+    transform: translateY(-6.12px) rotate(45deg);
+}
+
+.burger-menu-label:hover {
+    opacity: 0.5;
+}
+
+body:has(#burger-menu-chekbox:checked) {
+    overflow: hidden;
+}
+
+@media screen and (max-width: 1024px) {
+    header {
+        padding: 25px 20px;
+    }
+
+    .burger-menu-label {
+        display: flex;
+    }
+
+    nav {
+        display: none;
+    }
+
+    #burger-menu-chekbox:checked~.burger-menu {
+        display: flex;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .discount-for-sign label {
+        display: none;
+    }
+
+    .discount-for-sign p {
+        font-size: 12px;
+    }
+
+    header {
+        padding: 20px 16px;
+    }
+
+    .header-logo {
+        width: 126px;
+        height: 18px;
+    }
+
+    .header-costum-input {
+        display: none;
+    }
+
+    .header-search {
+        display: flex;
+    }
+}
