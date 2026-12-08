@@ -9,6 +9,12 @@ a {
     text-decoration: none;
 }
 
+@font-face {
+    font-family: integral;
+    src: url(fonts/IntegralCF-Bold.woff2);
+    font-style: normal;
+    font-display: swap;
+}
 .container {
     width: 100%;
     display: flex;
@@ -189,7 +195,7 @@ nav a:hover {
     left: 0px;
 
     background-color: white;
-
+    z-index: 100;
     display: none;
 }
 
@@ -304,4 +310,140 @@ body:has(#burger-menu-chekbox:checked) {
     .header-search {
         display: flex;
     }
+}
+
+.hero{
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    padding: 109.5px 100px;
+    background-color: #F2F0F1;
+}
+.hero-content{
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    z-index: 2;
+}
+.hero-text{
+    display: flex;
+    flex-direction: column;
+    gap: 31.5px;
+}
+.hero-text h1{
+    font-family: 'integral';
+    font-size: 64px;
+    line-height: 64px;
+    font-weight: 400;
+    max-width: 577px;
+}
+.hero-text p{
+    max-width: 545px;
+    font-size: 16px;
+    line-height: 22px;
+    color: black;
+    opacity: 0.6;
+}
+.hero-text a{
+    font-size: 16px;
+    padding: 16px 54px;
+    background-color: black;
+    color: white;
+    border-radius: 62px;
+    width: 210px;
+    text-align: center;
+}
+.hero-text a:hover {
+    opacity: 0.5;
+}
+.hero-statics{
+    display: flex;
+    gap: 64px;
+}
+.hero-static{
+    display: flex;
+    flex-direction: column;
+}
+.hero-static p:first-child{
+    font-size: 40px;
+    font-weight: 600;
+    color: black;
+}
+.hero-static p:last-child{
+    font-size: 16px;
+    line-height: 22px;
+    color: black;
+    opacity: 0.6;
+}
+.hero-img {
+    position: absolute;
+    width: 650px;
+    height: 663px;
+    right: 20px;
+    bottom: 0;
+    z-index: 1;
+}
+.hero-img img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+}
+@media screen and (max-width: 1024px) {
+    .hero {
+        padding: 60px 60px;
+    }
+    .hero-content{
+        gap: 35px;
+    }
+    .hero-text{
+        gap: 20px;
+    }
+    .hero-text h1{
+        font-size: 40px;
+        line-height: 40px;
+        font-weight: 400;
+        max-width: 450px;
+    }
+    .hero-text p{
+        max-width: 415px;
+        font-size: 14px;
+        line-height: 20px;
+    }
+    .hero-text a{
+        font-size: 14px;
+        padding: 16px 50px;
+        width: 180px;
+        text-align: center;
+        
+    }
+    .hero-statics{
+        gap: 30px;
+    }
+    .hero-static p:first-child{
+        font-size: 28px;
+        font-weight: 600;
+        color: black;
+    }
+    .hero-static p:last-child{
+        font-size: 14px;
+        line-height: 22px;
+        color: black;
+        opacity: 0.6;
+    }
+    .hero-img {
+        width: 480px;
+        height: 493px;
+        z-index: 1;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    header {
+        padding: 20px 16px;
+    }
+
 }
