@@ -588,11 +588,13 @@ body:has(#burger-menu-chekbox:checked) {
         height: 448px;
         opacity: 1.0;
     }
-    .big-star{
+
+    .big-star {
         top: 40px;
         right: 21px;
     }
-    .small-star{
+
+    .small-star {
         top: 137px;
         left: 27px;
     }
@@ -657,9 +659,10 @@ body:has(#burger-menu-chekbox:checked) {
 }
 
 @media screen and (max-width: 1024px) {
-    .brads-logos{
+    .brads-logos {
         padding: 40px 60px;
     }
+
     .versace-logo {
         width: 116.74px;
         height: 23.25px;
@@ -685,8 +688,9 @@ body:has(#burger-menu-chekbox:checked) {
         height: 21.75px;
     }
 }
+
 @media screen and (max-width: 768px) {
-    .brads-logos{
+    .brads-logos {
         padding: 39px 16.07px;
         column-gap: 34px;
         row-gap: 20.35px;
