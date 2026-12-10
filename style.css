@@ -533,8 +533,9 @@ body:has(#burger-menu-chekbox:checked) {
 
 @media screen and (max-width: 768px) {
     .hero {
-        padding: 20px 0px;
+        padding: 20px 0px 0px 0px;
         flex-wrap: wrap;
+        justify-content: center;
     }
 
     .hero-content {
@@ -582,13 +583,18 @@ body:has(#burger-menu-chekbox:checked) {
 
     .hero-img {
         position: relative;
+        right: 0;
         width: 390px;
         height: 448px;
+        opacity: 1.0;
     }
-
-    .hero-img img:last-child {
-        left: -50%;
-        transform: translateX(50%);
+    .big-star{
+        top: 40px;
+        right: 21px;
+    }
+    .small-star{
+        top: 137px;
+        left: 27px;
     }
 
 }
@@ -602,5 +608,87 @@ body:has(#burger-menu-chekbox:checked) {
     .hero-static:first-child {
         padding-left: 0px;
         border: none;
+    }
+}
+
+.brads-logos {
+    display: flex;
+    width: 100%;
+    background-color: black;
+    padding: 42px 100.86px;
+    column-gap: 106px;
+    row-gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.versace-logo {
+    width: 166.48px;
+    height: 33.16px;
+}
+
+.zara-logo {
+    width: 91px;
+    height: 38px;
+}
+
+.gucci-logo {
+    width: 156px;
+    height: 36px;
+}
+
+.prada-logo {
+    width: 194px;
+    height: 32px;
+}
+
+.calvin-clein-logo {
+    width: 206.79px;
+    height: 33.35px;
+}
+
+.versace-logo img,
+.zara-logo img,
+.gucci-logo img,
+.prada-logo img,
+.calvin-clein-logo img {
+    width: 100%;
+    height: 100%;
+}
+
+@media screen and (max-width: 1024px) {
+    .brads-logos{
+        padding: 40px 60px;
+    }
+    .versace-logo {
+        width: 116.74px;
+        height: 23.25px;
+    }
+
+    .zara-logo {
+        width: 63.81px;
+        height: 26.65px;
+    }
+
+    .gucci-logo {
+        width: 109.39px;
+        height: 25.24px;
+    }
+
+    .prada-logo {
+        width: 127px;
+        height: 21px;
+    }
+
+    .calvin-clein-logo {
+        width: 134.84px;
+        height: 21.75px;
+    }
+}
+@media screen and (max-width: 768px) {
+    .brads-logos{
+        padding: 39px 16.07px;
+        column-gap: 34px;
+        row-gap: 20.35px;
     }
 }
