@@ -696,3 +696,214 @@ body:has(#burger-menu-chekbox:checked) {
         row-gap: 20.35px;
     }
 }
+
+.new-arrivals{
+    display: flex;
+    flex-direction: column;
+    padding: 0px 100px;
+    width: 100%;
+}
+.new-arrivals-title{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 168px;
+}
+.new-arrivals-title h2{
+    font-size: 48px;
+    line-height: 58px;
+    font-family: 'integral';
+    font-weight: 400;
+}
+
+.arrivals-products{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 36px;
+    padding-bottom: 63px;
+    border-bottom: solid 2px rgba(0, 0, 0, 0.1);
+}
+.arrivals-product-card-bar{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.arrivals-product-card{
+    display: flex;
+    flex-direction: column;
+}
+.arrivals-product-card:hover{
+    opacity: 0.9;
+}
+.arrivals-card-img{
+    width: 295px;
+}
+.arrivals-card-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.arrivals-card-info{
+    display: flex;
+    flex-direction: column;
+    padding-top: 16px;
+    gap: 8px;
+}
+.arrivals-card-info-title{
+    font-size: 20px;
+    font-weight: 600;
+    color: black;
+}
+.arrivals-card-rate{
+    display: flex;
+    gap: 13px;
+}
+.arrivals-card-star-rate{
+    display: flex;
+    gap: 5.31px;
+}
+.arrivals-card-star-rate img{
+    width: 18.49px;
+    height: 18.49px;
+}
+.arrivals-card-star-rate img:last-child{
+    width: 8.79px;
+}
+.arrivals-card-rate p{
+    font-size: 14px;
+    color: black;
+}
+.arrivals-card-rate p span{
+    opacity: 0.6;
+}
+.arrivals-card-info-price{
+    display: flex;
+    gap: 10px;
+}
+.arrivals-card-info-price p:first-child{
+    font-size: 24px;
+    font-weight: 550;
+    color: black;
+}
+.arrivals-old-price{
+    font-size: 24px;
+    font-weight: 550;
+    color: black;
+    opacity: 0.4;
+
+    text-decoration: line-through;
+    text-decoration-thickness: 1px;
+}
+.arrivals-price-discount{
+    font-size: 12px;
+    line-height: 22px;
+    color: #FF3333;
+
+    padding: 6px 14px;
+    background-color: rgba(255, 51, 51, 0.1);
+    border-radius: 62px;
+}
+.arrivals-view-all{
+    text-align: center;
+    width: 218px;
+    font-size: 16px;
+    font-weight: 500;
+    color: black;
+    padding: 16px 54px;
+
+    border: solid 2px rgba(0, 0, 0, 0.1);
+    border-radius: 62px;
+}
+
+.arrivals-view-all:hover{
+    opacity: 0.5;
+}
+
+@media screen and (max-width: 1024px) {
+    .new-arrivals {
+        padding: 0px 0px 0px 60px;
+    }
+    .new-arrivals-title{
+        height: 160px;
+        padding-right: 60px;
+    }
+    .new-arrivals-title h2{
+        font-size: 40px;
+        line-height: 48px;
+    }
+    .arrivals-products{
+        align-items: stretch;
+    }
+    .arrivals-product-card-bar{
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+    .arrivals-view-all{
+        width: calc(100% - 60px);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .new-arrivals {
+        padding: 0px 0px 0px 16px;
+    }
+    .new-arrivals-title{
+        height: 102px;
+        padding-right: 16px;
+    }
+    .new-arrivals-title h2{
+        font-size: 32px;
+        line-height: 40px;
+    }
+    .arrivals-products{
+        gap: 24px;
+        padding-bottom: 40px;
+    }
+    .arrivals-product-card-bar{
+        gap: 16px;
+    }
+    .arrivals-card-img{
+        width: 198px;
+        height: 200.01px;
+    }
+    .arrivals-card-info{
+        padding-top: 16px;
+    }
+    .arrivals-card-info-title{
+        font-size: 16px;
+    }
+    .arrivals-card-rate{
+        gap: 11px;
+    }
+    .arrivals-card-star-rate{
+        gap: 4.44px;
+    }
+    .arrivals-card-star-rate img{
+        width: 15.47px;
+        height: 15.47px;
+    }
+    .arrivals-card-star-rate img:last-child{
+        width: 7.36px;
+    }
+    .arrivals-card-info-price{
+        gap: 5px;
+    }
+    .arrivals-card-info-price p:first-child, .arrivals-old-price{
+        font-size: 20px;
+    }
+    .arrivals-price-discount{
+        display: flex;
+        align-items: center;
+        font-size: 10px;
+        line-height: 14px;
+        padding: 6px 14px;
+    }
+    .arrivals-view-all{
+        width: calc(100% - 16px);
+    }
+}
