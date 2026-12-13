@@ -78,6 +78,10 @@ header {
     gap: 15px;
     width: 100%;
     padding: 24px 100px;
+    position: sticky;
+    top: 0;
+    z-index: 99;
+    background-color: #F0F0F0;
 }
 
 .header-logo {
@@ -192,7 +196,7 @@ nav a:hover {
     padding: 0px 20px;
 
     position: absolute;
-    top: 136px;
+    top: 98px;
     left: 0px;
 
     background-color: white;
@@ -310,6 +314,10 @@ body:has(#burger-menu-chekbox:checked) {
 
     .header-search {
         display: flex;
+    }
+
+    .burger-menu {
+        top: 64px;
     }
 }
 
@@ -732,6 +740,10 @@ body:has(#burger-menu-chekbox:checked) {
     gap: 36px;
     padding-bottom: 63px;
     border-bottom: solid 2px rgba(0, 0, 0, 0.1);
+}
+
+#arrivals-products-two {
+    border: none;
 }
 
 .arrivals-product-card-bar {
