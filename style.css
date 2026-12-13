@@ -321,6 +321,11 @@ body:has(#burger-menu-chekbox:checked) {
     }
 }
 
+main {
+    display: flex;
+    flex-direction: column;
+}
+
 .hero {
     display: flex;
     align-items: center;
@@ -976,5 +981,200 @@ body:has(#burger-menu-chekbox:checked) {
     .topselling-card-star-rate img {
         width: 15.47px;
         height: 15.47px;
+    }
+}
+
+.browse-by-dress-style-container {
+    width: 100%;
+    padding: 17px 100.5px;
+}
+
+.browse-by-dress-style {
+    display: flex;
+    flex-direction: column;
+    padding: 0px 64px;
+    background-color: #F0F0F0;
+    border-radius: 40px;
+}
+
+.browse-by-dress-style-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 192px;
+}
+
+.browse-by-dress-style-title h2 {
+    font-size: 48px;
+    line-height: 58px;
+    font-family: 'integral';
+    font-weight: 400;
+}
+
+.browse-style {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-bottom: 76px;
+}
+
+.browse {
+    display: flex;
+    gap: 20px;
+}
+
+.browse-casual,
+.browse-gym {
+    width: 407px;
+    height: 289px;
+    flex-shrink: 0
+}
+
+.browse-formal,
+.browse-party {
+    max-width: 684px;
+    height: 289px;
+    flex-shrink: 1;
+}
+
+.browse-casual,
+.browse-formal,
+.browse-party,
+.browse-gym {
+    position: relative;
+    display: flex;
+    background-color: white;
+    border-radius: 20px;
+    transition: opacity 0.1s;
+    transition-timing-function: ease;
+}
+
+.browse-casual:hover,
+.browse-formal:hover,
+.browse-party:hover,
+.browse-gym:hover {
+    opacity: 0.5;
+}
+
+.browse-casual img,
+.browse-formal img,
+.browse-party img,
+.browse-gym img {
+    border-radius: 20px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.browse-casual p,
+.browse-formal p,
+.browse-party p,
+.browse-gym p {
+    position: absolute;
+    top: 25px;
+    left: 36px;
+    font-size: 36px;
+    font-weight: 525;
+    color: black;
+}
+
+@media screen and (max-width: 1024px) {
+    .browse-by-dress-style-container {
+        padding: 17px 60px;
+    }
+
+    .browse-by-dress-style {
+        padding: 0px 32px;
+    }
+
+    .browse-by-dress-style-title {
+        height: 170px;
+    }
+
+    .browse-by-dress-style-title h2 {
+        font-size: 40px;
+        line-height: 48px;
+    }
+
+    .browse {
+        gap: 16px;
+    }
+
+    .browse-style {
+        gap: 16px;
+        padding-bottom: 32px;
+    }
+
+    .browse-casual,
+    .browse-gym {
+        width: 407px;
+        height: 289px;
+        flex-shrink: 1;
+    }
+
+    .browse-gym img {
+        object-fit: cover;
+    }
+
+    .browse-formal,
+    .browse-party {
+        max-width: 684px;
+        height: 289px;
+        flex-shrink: 1;
+    }
+
+    .browse-casual p,
+    .browse-formal p,
+    .browse-party p,
+    .browse-gym p {
+        font-size: 30px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .browse-by-dress-style-container {
+        padding: 10px 16px;
+    }
+
+    .browse-by-dress-style {
+        padding: 0px 24px;
+    }
+
+    .browse-by-dress-style-title {
+        height: 140px;
+    }
+
+    .browse-by-dress-style-title h2 {
+        font-size: 32px;
+        line-height: 36px;
+        text-align: center;
+    }
+
+    .browse-style {
+        padding-bottom: 32px;
+    }
+
+    .browse {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .browse-casual,
+    .browse-gym,
+    .browse-formal,
+    .browse-party {
+        width: 310px;
+        height: 190px;
+    }
+
+    .browse-casual p,
+    .browse-formal p,
+    .browse-party p,
+    .browse-gym p {
+        font-size: 24px;
+        top: 16px;
+        left: 24px;
     }
 }
