@@ -1190,6 +1190,7 @@ main {
 .customers-title {
     display: flex;
     padding: 0px 100px;
+    gap: 30px;
     align-items: flex-end;
     justify-content: space-between;
 }
@@ -1302,4 +1303,137 @@ main {
     font-size: 16px;
     line-height: 22px;
     color: rgba(0, 0, 0, 0.6);
+}
+
+@media screen and (max-width: 1024px) {
+    .happy-customers {
+        padding: 65px 0px;
+        gap: 32px;
+    }
+
+    .customers-title {
+        padding: 0px 60px;
+    }
+
+    .customers-title h2 {
+        font-size: 40px;
+        line-height: 48px;
+    }
+
+    .happy-customers-comments {
+        gap: 16px;
+    }
+
+    .Mooen-comment,
+    .James-comment,
+    .Alex-comment,
+    .Sarah-comment,
+    .first-Sarah-comment {
+        padding: 26px 26px;
+        width: 379px;
+        height: 213px;
+        gap: 12px;
+    }
+
+    .first-Sarah-comment,
+    .Mooen-comment {
+        display: none;
+    }
+
+    .comment-rate-stars {
+        gap: 5.51px;
+    }
+
+    .rate-star,
+    .rate-star img {
+        width: 19.19px;
+        height: 19.19px;
+    }
+
+    .customer-comment-text {
+        gap: 8px;
+    }
+
+    .comment-author p {
+        font-size: 18px;
+        line-height: 22px;
+    }
+
+    .checkmark-green {
+        width: 19px;
+        height: 19px;
+    }
+
+    .comment {
+        font-size: 14px;
+        line-height: 20px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .happy-customers {
+        padding: 50px 0px;
+        gap: 24px;
+    }
+
+    .customers-title {
+        padding: 0px 16px;
+    }
+
+    .customers-title h2 {
+        font-size: 32px;
+        line-height: 36px;
+    }
+
+    .happy-customers-comments {
+        gap: 16px;
+    }
+
+    .Alex-comment,
+    .Sarah-comment {
+        padding: 24px 24px;
+        width: 358px;
+        max-height: 250px;
+    }
+
+    .James-comment {
+        display: none;
+    }
+
+    .comment-author p {
+        font-size: 16px;
+        line-height: 22px;
+    }
+
+    .checkmark-green {
+        width: 19px;
+        height: 19px;
+    }
+
+    .comment {
+        font-size: 14px;
+        line-height: 20px;
+    }
+}
+
+@media screen and (max-width: 430px) {
+    .customers-title {
+        gap: 5px;
+    }
+
+    .arrow-buttons {
+        gap: 8px;
+    }
+
+    .Alex-comment {
+        display: none;
+    }
+
+    .Sarah-comment {
+        flex-shrink: 1;
+    }
+
+    .happy-customers-comments {
+        padding: 0px 16px;
+    }
 }
