@@ -1449,15 +1449,21 @@ footer {
 .suscribe-for-offers {
     display: flex;
     position: absolute;
-    top: 0px;
-    left: 100.5px;
-    align-items: center;
     justify-content: space-between;
+    align-items: center;
     padding: 36px 64px;
-    width: 1240px;
+    gap: 25px;
+    
+    z-index: 2;
+    top: 0px;
+    left: 50%;
+    transform: translateX(-50%);
+    width:calc(100% - 200px);
+    
     border-radius: 20px;
-    flex-shrink: 1;
     background-color: black;
+
+    
 }
 
 .suscribe-for-offers h2 {
@@ -1541,6 +1547,7 @@ footer {
     justify-content: space-between;
     padding: 0px 0px 50px 0px;
     border-bottom: solid 2px rgba(0, 0, 0, 0.1);
+    gap: 25px;
 }
 
 .company-footer-logo-socials {
@@ -1596,6 +1603,7 @@ footer {
     justify-content: space-between;
     width: 878.5px;
     flex-shrink: 1;
+    gap: 25px;
 }
 
 .company-links {
@@ -1654,3 +1662,86 @@ footer {
     background-color: white;
     border-radius: 5.38px;
 }
+@media screen and (max-width: 1084px) {
+    footer{
+        padding-top: 150px;
+    }
+}
+@media screen and (max-width: 1024px) {
+    footer {
+        padding-top: 200px;
+    }
+    .suscribe-for-offers {
+        flex-direction: column;
+        align-items: center;
+        width: calc(100% - 120px);
+        padding: 36px 40px;
+    }
+    .subscribe-to-newsletter {
+        width: 100%;
+        max-width: 436px;
+    }
+
+    .newsletter-custom-input input {
+        width: 100%;
+    }
+    .footer-content{
+        flex-direction: column;
+    }
+    .company-footer-logo-socials{
+        width: 100%;
+        flex-shrink: 1;
+    }
+    .company-links-bar{
+        width: 100%;
+        flex-wrap: wrap;
+    }
+    .payment-methods{
+        flex-direction: column;
+        gap: 16px;
+        align-items: center;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .suscribe-for-offers {
+        width: calc(100% - 32px);
+        padding: 32px 24px;
+        gap: 24px;
+    }
+
+    .suscribe-for-offers h2 {
+        font-size: 32px;
+        line-height: 35px;
+    }
+    .subscribe-to-newsletter a{
+        font-size: 14px;
+    }
+    footer {
+        padding: 150px 0px 0px;
+    }
+    .main-footer {
+        padding: 160px 17px 77.3px 17px;
+    }
+    .company-footer-logo-socials{
+        gap: 20px;
+    }
+    .company-footer-logo{
+        gap: 14px;
+    }
+    .company-footer-logo p:first-child{
+        font-size: 28.85px;
+    }
+    .company-links{
+        gap: 16px;
+    }
+    .links{
+        gap: 16px;
+    }
+}
+@media screen and (max-width: 390px) {
+    .main-footer {
+        padding: 200px 17px 77.3px 17px;
+    }
+}
+
